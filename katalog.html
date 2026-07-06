@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Tonerzentrale – Katalog offline</title>
+<script src="offline_mirror/data.js"></script>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, Helvetica, sans-serif; font-size: 14px; background: #f4f4f4; color: #222; }
+
+/* ── HEADER ── */
+#header { background: #2d2d2d; color: #fff; padding: 10px 16px; }
+#header h2 { font-size: 12px; text-align: center; color: #ccc; margin-bottom: 6px; letter-spacing: 1px; }
+.search-grid { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; }
+.search-row { display: flex; align-items: center; gap: 4px; }
+.search-row label { color: #ccc; font-size: 12px; white-space: nowrap; min-width: 100px; text-align: right; }
+.search-row input { width: 180px; padding: 4px 6px; border: 1px solid #555; background: #3a3a3a; color: #fff; font-size: 13px; }
+.search-row input:focus { outline: none; border-color: #04B4AE; }
+.search-row button { background: #04B4AE; border: none; color: #fff; padding: 4px 8px; cursor: pointer; font-size: 13px; }
+.search-row button:hover { background: #039e9a; }
+
+/* ── TABS ── */
+#tabs { background: #fff; border-bottom: 2px solid #04B4AE; padding: 0 16px; display: flex; gap: 0; }
+.tab { padding: 8px 18px; cursor: pointer; border-bottom: 3px solid transparent; font-size: 13px; color: #555; margin-bottom: -2px; }
+.tab.active { border-bottom-color: #04B4AE; color: #04B4AE; font-weight: bold; }
+
+/* ── TEST TONERA PANEL ── */
+#test-panel { display: none; background: #fff; padding: 12px 16px; border-bottom: 1px solid #ddd; }
+#test-panel label { font-weight: bold; margin-right: 8px; }
+#test-input { padding: 5px 8px; width: 280px; border: 1px solid #aaa; font-size: 14px; }
+#test-btn { background: #04B4AE; color: #fff; border: none; padding: 5px 14px; cursor: pointer; font-size: 14px; margin-left: 6px; }
+
+/* ── COUNTER ── */
+#counter { padding: 6px 16px; font-size: 12px; color: #666; background: #fff; border-bottom: 1px solid #e0e0e0; }
+
+/* ── WYNIKI ── */
+#results { padding: 10px 16px; }
+.section-title { font-size: 20px; font-weight: bold; text-align: center; margin: 8px 0 12px; }
+
+.card { background: #fff; border: 1px solid #ccc; margin-bottom: 10px; }
+.card-header { background: #3a3a3a; color: #fff; padding: 5px 10px; font-size: 13px; display: flex; align-items: center; gap: 8px; }
+.card-header .title { font-weight: bold; }
+.card-header .mehr { color: #04B4AE; font-size: 12px; cursor: pointer; margin-left: auto; white-space: nowrap; }
+.card-body { display: flex; align-items: stretch; gap: 0; padding: 8px; }
+
+.col-color { width: 90px; text-align: center; flex-shrink: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 4px; }
+.color-icon { font-size: 22px; line-height: 1; }
+.producer-badge { font-size: 10px; font-weight: bold; background: #eee; border: 1px solid #ccc; padding: 2px 6px; border-radius: 2px; }
+
+.col-info { width: 160px; flex-shrink: 0; padding: 4px 8px; font-size: 12px; line-height: 1.8; }
+.col-info .lbl { color: #666; }
+.col-info .val { font-weight: bold; }
+
+.col-img { width: 100px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.col-img img { max-width: 90px; max-height: 90px; object-fit: contain; }
+.col-img .no-img { font-size: 28px; color: #ccc; }
+
+.col-price { flex: 1; padding: 4px 12px; display: flex; flex-direction: column; justify-content: center; }
+.price-netto { font-size: 22px; font-weight: bold; color: #000; }
+.price-brutto { font-size: 12px; color: #c00; }
+.art-nr { font-size: 11px; color: #666; margin-top: 6px; }
+
+.col-cart { width: 80px; flex-shrink: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 4px; }
+.cart-icon { font-size: 26px; color: #04B4AE; }
+.cart-qty { width: 36px; text-align: center; border: 1px solid #999; font-size: 13px; padding: 2px; }
+
+.col-ampel { width: 80px; flex-shrink: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 11px; color: #555; }
+.ampel-dots { display: flex; gap: 4px; }
+.dot { width: 14px; height: 14px; border-radius: 50%; background: #ccc; }
+.dot.green { background: #22c55e; }
+.dot.yellow { background: #eab308; }
+.dot.red { background: #ef4444; }
+.versand { color: #04B4AE; text-decoration: underline; cursor: pointer; font-size: 11px; }
+
+/* ── COMPAT BOX ── */
+.compat-box { display: none; border-top: 1px solid #ddd; padding: 10px 12px; background: #f9f9f9; }
+.compat-box.open { display: block; }
+.compat-title { font-weight: bold; font-size: 13px; margin-bottom: 4px; color: #333; }
+.compat-subtitle { font-size: 11px; color: #888; margin-bottom: 10px; }
+.series-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+.series-box { border: 1px solid #cbd5e1; border-radius: 6px; padding: 8px 10px; background: #fff; }
+.series-name { font-weight: bold; font-size: 12px; margin-bottom: 6px; color: #1e293b; }
+.printer-chip { font-size: 12px; padding: 3px 7px; border: 1px solid #e2e8f0; border-radius: 4px; margin-bottom: 4px; color: #475569; background: #fff; display: block; }
+.no-printers { font-size: 12px; color: #999; font-style: italic; }
+
+/* ── EMPTY ── */
+#empty { text-align: center; padding: 40px; color: #666; display: none; }
+
+@media (max-width: 640px) {
+  .card-body { flex-wrap: wrap; }
+  .col-img, .col-cart, .col-ampel { display: none; }
+  .search-row label { min-width: 80px; }
+  .search-row input { width: 130px; }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div id="header">
+  <h2>Verbrauchsmaterial-Schnellsuche</h2>
+  <div class="search-grid">
+    <div class="search-row">
+      <label>Modell / Typ:</label>
+      <input id="s-modell" type="text" placeholder="np. LaserJet 1020" oninput="search('modell')"/>
+      <button onclick="search('modell')">🔍</button>
+    </div>
+    <div class="search-row">
+      <label>Herst.-Art.Nr:</label>
+      <input id="s-herst" type="text" placeholder="np. Q2612A" oninput="search('herst')"/>
+      <button onclick="search('herst')">🔍</button>
+    </div>
+    <div class="search-row">
+      <label>ReTec-Art.Nr:</label>
+      <input id="s-retec" type="text" placeholder="np. HP-Q2612" oninput="search('retec')"/>
+      <button onclick="search('retec')">🔍</button>
+    </div>
+  </div>
+</div>
+
+<!-- TABS -->
+<div id="tabs">
+  <div class="tab active" onclick="switchTab('wyniki')">Wyniki wyszukiwania</div>
+  <div class="tab" onclick="switchTab('test')">🖨️ Test Tonera</div>
+</div>
+
+<!-- TEST PANEL -->
+<div id="test-panel">
+  <label for="test-input">Wpisz model swojej drukarki:</label>
+  <input id="test-input" type="text" placeholder="np. HP LaserJet 1020"/>
+  <button id="test-btn" onclick="runTest()">Sprawdź</button>
+</div>
+
+<!-- COUNTER -->
+<div id="counter">Ładowanie…</div>
+
+<!-- WYNIKI -->
+<div id="results">
+  <div class="section-title" id="section-title">Suchergebnisse</div>
+  <div id="cards"></div>
+  <div id="empty">Brak tonerów spełniających kryteria wyszukiwania.</div>
+</div>
+
+<script>
+let ALL = [];
+let activeTab = 'wyniki';
+let testQuery = '';
+
+// ── Kolory ──────────────────────────────────────────────────────────────
+const KOLOR_ICON = {
+  'Czarny':   { sym: '▲', color: '#111' },
+  'Cyan':     { sym: '▲', color: '#00b4d8' },
+  'Magenta':  { sym: '▲', color: '#e040fb' },
+  'Żółty':    { sym: '▲', color: '#f5c400' },
+  'Biały':    { sym: '▲', color: '#bbb' },
+  'Kolorowy': { sym: '▲', color: 'linear-gradient(135deg,#f00,#0f0,#00f)' },
+};
+
+function colorIcon(kolor) {
+  const k = KOLOR_ICON[kolor];
+  if (!k) return '<span style="color:#aaa;font-size:20px">◆</span>';
+  return `<span style="color:${k.color};font-size:24px">${k.sym}</span>`;
+}
+
+// ── Ampel ───────────────────────────────────────────────────────────────
+function ampelHtml(ampel) {
+  const g = ampel === 'gruen' ? 'green' : '';
+  const y = ampel === 'gelb'  ? 'yellow': '';
+  const r = ampel === 'rot'   ? 'red'   : '';
+  return `<div class="ampel-dots">
+    <div class="dot ${g}"></div>
+    <div class="dot ${y}"></div>
+    <div class="dot ${r}"></div>
+  </div>
+  <span>${ampel === 'gruen' ? 'lieferbar' : ampel === 'gelb' ? 'eingeschr.' : ampel === 'rot' ? 'nicht lief.' : ''}</span>`;
+}
+
+// ── Grupowanie drukarek po serii ────────────────────────────────────────
+function getSeries(name) {
+  const words = name.trim().split(/\s+/);
+  // Usuń ostatni token jeśli zawiera cyfrę lub jest skrótem modelu
+  let cut = words.length;
+  for (let i = words.length - 1; i >= Math.max(1, words.length - 2); i--) {
+    if (/\d/.test(words[i])) { cut = i; break; }
+  }
+  return words.slice(0, Math.max(2, cut)).join(' ');
+}
+
+function groupPrinters(drukarki) {
+  const map = {};
+  for (const d of drukarki) {
+    const s = getSeries(d);
+    if (!map[s]) map[s] = [];
+    map[s].push(d);
+  }
+  return map;
+}
+
+function compatHtml(drukarki) {
+  if (!drukarki || drukarki.length === 0)
+    return '<p class="no-printers">Brak danych o kompatybilności.</p>';
+  const groups = groupPrinters(drukarki);
+  let html = '<div class="series-grid">';
+  for (const [serie, printers] of Object.entries(groups)) {
+    html += `<div class="series-box"><div class="series-name">Serie ${serie}</div>`;
+    for (const p of printers)
+      html += `<span class="printer-chip">${p}</span>`;
+    html += '</div>';
+  }
+  html += '</div>';
+  return html;
+}
+
+// ── Karta produktu ──────────────────────────────────────────────────────
+function cardHtml(t, idx) {
+  const netto   = t.cena_netto  != null ? t.cena_netto.toFixed(2).replace('.', ',') + ' €' : '–';
+  const brutto  = t.cena_brutto != null ? '(' + t.cena_brutto.toFixed(2).replace('.', ',') + ' € *)' : '';
+  const seiten  = t.seitenpreis_cent != null ? t.seitenpreis_cent.toFixed(1).replace('.', ',') + ' Cent' : '–';
+  const strony  = t.strony ? t.strony.toLocaleString('de') : '–';
+  const compat  = compatHtml(t.drukarki);
+  const compatId = 'compat-' + idx;
+
+  return `
+<div class="card">
+  <div class="card-header">
+    <span class="title">${t.nazwa || '–'}</span>
+    <span class="mehr" onclick="toggleCompat('${compatId}')">…więcej szczegółów ▾</span>
+  </div>
+  <div class="card-body">
+    <div class="col-color">
+      ${colorIcon(t.kolor)}
+      <span style="font-size:11px;color:#555">${t.kolor ? t.kolor + ' Toner' : ''}</span>
+      <span class="producer-badge">${t.producent || '?'}</span>
+    </div>
+    <div class="col-info">
+      <div><span class="lbl">Code: </span><span class="val">${t.kod_prod || t.kod || '–'}</span></div>
+      <div><span class="lbl">Seitenzahl: </span><span class="val">${strony}</span></div>
+      <div><span class="lbl">Seitenpreis: </span><span class="val">${seiten}</span></div>
+      <div><span class="lbl">Typ: </span><span>${t.typ || '–'}</span></div>
+    </div>
+    <div class="col-img">
+      <span class="no-img">📦</span>
+    </div>
+    <div class="col-price">
+      <div class="price-netto">${netto}</div>
+      <div class="price-brutto">${brutto}</div>
+      <div class="art-nr">${t.kod || ''}</div>
+    </div>
+    <div class="col-cart">
+      <div class="cart-icon">🛒</div>
+      <input class="cart-qty" type="number" value="1" min="1"/>
+    </div>
+    <div class="col-ampel">
+      ${ampelHtml(t.ampel)}
+      <span class="versand">Versandinfo</span>
+    </div>
+  </div>
+  <div class="compat-box" id="${compatId}">
+    <div class="compat-title">Kompatible Drucker für diesen Artikel:</div>
+    <div class="compat-subtitle">Nach Serien gruppiert für eine bessere Übersicht.</div>
+    ${compat}
+  </div>
+</div>`;
+}
+
+function toggleCompat(id) {
+  const el = document.getElementById(id);
+  if (el) el.classList.toggle('open');
+}
+
+// ── Renderowanie ────────────────────────────────────────────────────────
+function render(list) {
+  const container = document.getElementById('cards');
+  const empty     = document.getElementById('empty');
+  const counter   = document.getElementById('counter');
+
+  if (list.length === 0) {
+    container.innerHTML = '';
+    empty.style.display = 'block';
+  } else {
+    container.innerHTML = list.map((t, i) => cardHtml(t, i)).join('');
+    empty.style.display = 'none';
+  }
+  counter.textContent = `Wyświetlane: ${list.length} / ${ALL.length} produktów`;
+}
+
+// ── Wyszukiwanie ────────────────────────────────────────────────────────
+function search(mode) {
+  if (activeTab !== 'wyniki') switchTab('wyniki');
+
+  const modell = document.getElementById('s-modell').value.trim().toLowerCase();
+  const herst  = document.getElementById('s-herst').value.trim().toLowerCase();
+  const retec  = document.getElementById('s-retec').value.trim().toLowerCase();
+
+  let results = ALL;
+
+  if (modell) {
+    results = results.filter(t =>
+      t.drukarki && t.drukarki.some(d => d.toLowerCase().includes(modell))
+    );
+  }
+  if (herst) {
+    results = results.filter(t =>
+      (t.kod_prod || '').toLowerCase().includes(herst)
+    );
+  }
+  if (retec) {
+    results = results.filter(t =>
+      (t.kod || '').toLowerCase().includes(retec)
+    );
+  }
+
+  document.getElementById('section-title').textContent = 'Suchergebnisse';
+  render(results);
+}
+
+// ── Test Tonera ─────────────────────────────────────────────────────────
+function runTest() {
+  const q = document.getElementById('test-input').value.trim().toLowerCase();
+  testQuery = q;
+  if (!q) return;
+
+  const matches = ALL.filter(t =>
+    t.drukarki && t.drukarki.some(d => d.toLowerCase().includes(q))
+  );
+
+  document.getElementById('section-title').textContent =
+    `Tonery pasujące do: "${document.getElementById('test-input').value.trim()}"`;
+
+  const empty = document.getElementById('empty');
+  if (matches.length === 0) {
+    document.getElementById('cards').innerHTML = '';
+    empty.innerHTML = `Brak tonerów do "<strong>${document.getElementById('test-input').value.trim()}</strong>" w pobranych danych<br>(pobrano ${ALL.length} z ~22 033 produktów).`;
+    empty.style.display = 'block';
+  } else {
+    render(matches);
+  }
+}
+
+// ── Zakładki ────────────────────────────────────────────────────────────
+function switchTab(tab) {
+  activeTab = tab;
+  document.querySelectorAll('.tab').forEach((el, i) => {
+    el.classList.toggle('active', (i === 0 && tab === 'wyniki') || (i === 1 && tab === 'test'));
+  });
+  document.getElementById('test-panel').style.display = tab === 'test' ? 'block' : 'none';
+
+  if (tab === 'wyniki') {
+    document.getElementById('section-title').textContent = 'Suchergebnisse';
+    render(ALL);
+  } else {
+    document.getElementById('section-title').textContent = 'Test Tonera';
+    document.getElementById('cards').innerHTML = '';
+    document.getElementById('empty').style.display = 'none';
+    document.getElementById('counter').textContent = `${ALL.length} produktów w bazie`;
+  }
+}
+
+// ── Start ────────────────────────────────────────────────────────────────
+if (typeof window.TONER_DATA !== 'undefined') {
+  ALL = window.TONER_DATA.tonery || [];
+  render(ALL);
+} else {
+  document.getElementById('counter').textContent =
+    'Błąd: brak danych. Uruchom najpierw: python build_data.py';
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+/* SCHALTFLÄCHE ZUM HINZUFÜGEN VON BEWERTUNGEN */
+.subm { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #006699;
+		background-color: #FFFFFF; border: 0px solid #000000;	cursor:hand; padding:0px; margin:0px;
+		
+	}
+/* ENDE SCHALTFLÄCHE */
+
+.reviewasmall{ text-align: left;font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #666666}
+
+
+/* FEHLERMELDUNGEN */
+
+.notice		 { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #990000}
+
+/* ENDE FEHLERMELDUNGEN */
+/* Meldung wenn Artikel noch nicht Bewertet wurde */
+.noreview { text-align: left; font-family: Arial, Verdana, Helvetica, sans-serif; font-size: 13px; color: #990000;}
+
+
+.reviewborder{ font-family: Arial, Verdana, Helvetica, sans-serif; font-size: 11px; 
+			   border-collapse:collapse; border: 1px solid #000000;
+			 }
+
+
+/* FORMATIERUNG DER BEWERTUNGSAUSGABE AUF IHREN DETAILSEITEN */
+
+.reviewtable {background-color: Transparent; 
+			font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #000000;
+			border : 1px solid #CCCCCC;
+			width:100%;
+			margin-bottom: 10px;
+			border-collapse: collapse;
+			}
+	
+.reviewtd { background-color: #F8F8F8;
+		font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px; color: #000000;
+		border : 0px solid #000000;
+		font-style: italic;
+		padding-bottom: 0px;
+		border-collapse: collapse;
+		padding-left: 5px;
+}
+.reviewtdtxt {background-color: #F8F8F8;
+		font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #666666;
+		border : 1px solid #CCCCCC;
+		
+		padding-bottom: 5px;
+		padding-left: 5px;
+		padding-top: 5px;
+}
+
+
+.add { background-color: #FFFFFF;
+		font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #000000;
+		border : 0px solid #000000;
+}
+
+.reviewfooter { background-color: #F8F8F8;
+		font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #000000;
+		border : 0px solid #000000;
+		padding-bottom: 15px;
+		font-style: italic;
+		padding-left: 5px;
+}
+
+.reviewhelpful { background-color: #F8F8F8;
+		font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #000000;
+		border : 0px solid #000000;
+		font-weight: bold;
+		padding-left: 5px;
+}
+/* Formatierung des Ranges */
+.reviewtd span { 	font-style: normal;
+				background: #FFFFFF;
+				color: #FDA502;
+				font-weight: normal;
+				padding: 0px;
+				margin:0px;
+			
+				
+				text-decoration: underline overline;
+	}
+.reviewfooter form {
+	display:inline;
+}
+
+
+/*
+Benutzen falls Bewertungen per javascript ein und ausgeblendet werden sollen
+
+#reviews { display:none;}
+*/			
+/* ENDE DER FORMATIERUNG */
+	

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Katalog – Tonerzentrale</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+     background:#f1f5f9;color:#1e293b;min-height:100vh}
+header{background:#04B4AE;color:#fff;padding:1.1rem 2rem;
+       display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap}
+header h1{font-size:1.35rem;font-weight:700}
+header p{font-size:.82rem;opacity:.85}
+.search-wrap{padding:1.25rem 2rem}
+#search{width:100%;max-width:500px;padding:.6rem 1rem;
+        border:2px solid #cbd5e1;border-radius:8px;font-size:1rem;
+        background:#fff;outline:none;transition:border-color .15s}
+#search:focus{border-color:#04B4AE;box-shadow:0 0 0 3px rgba(4,180,174,.15)}
+.grid{display:flex;flex-wrap:wrap;gap:1.25rem;
+      padding:0 2rem 2.5rem;align-items:start}
+.card{background:#fff;border-radius:12px;
+      box-shadow:0 1px 4px rgba(0,0,0,.08),0 4px 14px rgba(0,0,0,.05);
+      padding:1.2rem;flex:1 1 230px;max-width:310px;
+      display:flex;flex-direction:column;gap:.45rem;
+      transition:box-shadow .15s,transform .15s}
+.card:hover{box-shadow:0 4px 16px rgba(4,180,174,.22),0 1px 4px rgba(0,0,0,.06);
+            transform:translateY(-2px)}
+.card.hidden{display:none!important}
+.card-top{min-height:1.6rem}
+.badge{display:inline-block;padding:.22rem .65rem;border-radius:999px;
+       font-size:.72rem;font-weight:700;letter-spacing:.03em}
+.product-name{font-size:.95rem;font-weight:600;line-height:1.35;color:#0f172a}
+.brand{font-size:.77rem;color:#64748b;text-transform:uppercase;letter-spacing:.06em}
+.price-brutto{font-size:1.25rem;font-weight:800;color:#0f172a;margin-top:.15rem}
+.price-netto{font-size:.78rem;color:#64748b}
+.pages{font-size:.78rem;color:#94a3b8}
+.meta{display:flex;align-items:center;gap:.45rem;margin-top:.3rem;flex-wrap:wrap}
+.dot{width:10px;height:10px;border-radius:50%;flex-shrink:0;display:inline-block}
+.avail{font-size:.77rem;color:#475569}
+.code{font-size:.7rem;color:#94a3b8;margin-left:auto;
+      font-family:ui-monospace,monospace;word-break:break-all}
+#empty{padding:1.5rem 2rem;color:#94a3b8;font-size:.95rem;display:none}
+@media(max-width:600px){
+  .search-wrap,.grid{padding-left:1rem;padding-right:1rem}
+  .card{max-width:100%}
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Tonerzentrale – Katalog</h1>
+  <p>5 produktów &nbsp;·&nbsp; offline mirror</p>
+</header>
+<div class="search-wrap">
+  <input id="search" type="search"
+         placeholder="Szukaj produktu, producenta, kodu..."
+         autocomplete="off" spellcheck="false">
+</div>
+<div class="grid" id="grid">
+  <article class="card" data-search="epson t08n2 tinte 28.0k cyan epson t08n2 c13t08n240 cyan">
+    <div class="card-top"><span class="badge" style="background:#0369a1;color:#e0f2fe">Cyan</span></div>
+    <div class="product-name">Epson T08N2 Tinte 28.0K Cyan</div>
+    <div class="brand">EPSON</div>
+    <div class="price-brutto">213,01 €</div>
+    <div class="price-netto">netto: 179,00 €</div>
+    <div class="pages">Strony: 28000</div>
+    <div class="meta">
+      <span class="dot" style="background:#22c55e"
+            title="lieferbar"></span>
+      <span class="avail">lieferbar</span>
+      <code class="code">T08N2 C13T08N240</code>
+    </div>
+  </article>
+  <article class="card" data-search="oki 9006259 toner 7.5k gelb oki 9006259 żółty">
+    <div class="card-top"><span class="badge" style="background:#a16207;color:#fef08a">Żółty</span></div>
+    <div class="product-name">OKI 9006259 Toner 7.5K Gelb</div>
+    <div class="brand">OKI</div>
+    <div class="price-brutto">217,65 €</div>
+    <div class="price-netto">netto: 182,90 €</div>
+    <div class="pages">Strony: 7500</div>
+    <div class="meta">
+      <span class="dot" style="background:#22c55e"
+            title="lieferbar"></span>
+      <span class="avail">lieferbar</span>
+      <code class="code">9006259</code>
+    </div>
+  </article>
+  <article class="card" data-search="olivetti b1453 toner 5.0k cyan olivetti b1453 cyan">
+    <div class="card-top"><span class="badge" style="background:#0369a1;color:#e0f2fe">Cyan</span></div>
+    <div class="product-name">Olivetti B1453 Toner 5.0K Cyan</div>
+    <div class="brand">OLIVETTI</div>
+    <div class="price-brutto">170,29 €</div>
+    <div class="price-netto">netto: 143,10 €</div>
+    <div class="pages">Strony: 5000</div>
+    <div class="meta">
+      <span class="dot" style="background:#f97316"
+            title="im Zulauf"></span>
+      <span class="avail">im Zulauf</span>
+      <code class="code">B1453</code>
+    </div>
+  </article>
+  <article class="card" data-search="olivetti b1455 toner 5.0k gelb olivetti b1455 żółty">
+    <div class="card-top"><span class="badge" style="background:#a16207;color:#fef08a">Żółty</span></div>
+    <div class="product-name">Olivetti B1455 Toner 5.0K Gelb</div>
+    <div class="brand">OLIVETTI</div>
+    <div class="price-brutto">170,29 €</div>
+    <div class="price-netto">netto: 143,10 €</div>
+    <div class="pages">Strony: 5000</div>
+    <div class="meta">
+      <span class="dot" style="background:#f97316"
+            title="im Zulauf"></span>
+      <span class="avail">im Zulauf</span>
+      <code class="code">B1455</code>
+    </div>
+  </article>
+  <article class="card" data-search="primera 53003 tinte 60ml gelb primera 53003 żółty">
+    <div class="card-top"><span class="badge" style="background:#a16207;color:#fef08a">Żółty</span></div>
+    <div class="product-name">Primera 53003 Tinte 60ml Gelb</div>
+    <div class="brand">PRIMERA</div>
+    <div class="price-brutto">92,58 €</div>
+    <div class="price-netto">netto: 77,80 €</div>
+    
+    <div class="meta">
+      <span class="dot" style="background:#f97316"
+            title="im Zulauf"></span>
+      <span class="avail">im Zulauf</span>
+      <code class="code">53003</code>
+    </div>
+  </article>
+</div>
+<p id="empty">Brak wyników dla podanej frazy.</p>
+<script>
+(function(){
+  var inp   = document.getElementById('search');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var empty = document.getElementById('empty');
+  function filter(){
+    var q = inp.value.toLowerCase().trim();
+    var n = 0;
+    cards.forEach(function(c){
+      var m = !q || (c.dataset.search||'').indexOf(q) !== -1;
+      c.classList.toggle('hidden', !m);
+      if(m) n++;
+    });
+    empty.style.display = (n===0 && q) ? 'block' : 'none';
+  }
+  inp.addEventListener('input', filter);
+  inp.addEventListener('search', filter);
+})();
+</script>
+</body>
+</html>

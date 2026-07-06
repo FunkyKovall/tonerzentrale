@@ -1,0 +1,3 @@
+﻿id;nazwa;kod_producenta;ean;strony;kolor;typ;cena_netto;cena_brutto;dostepnosc;ampel_kolor;producent
+1;OKI 9006259 Toner 7.5K Gelb;9006259;5031713074496;7500;Żółty;Original;182.9;217.65;lieferbar;gruen;OKI
+2;Utax PK5026K Toner 1.25K Schwarz;PK5026K 1T0C220UT0;4053768319507;1250;Czarny;Original;59.3;70.57;lieferbar;gruen;UTAX

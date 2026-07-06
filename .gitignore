@@ -1,0 +1,32 @@
+# Duże pliki — sync przez USB
+images/
+offline_mirror/shop/
+offline_mirror/shop.rar
+new/
+brakujace/
+
+# Przywróć statyczne strony info z shop/ (lekkie, warte wersjonowania)
+!offline_mirror/shop/*.html
+
+# Logi i kolejki
+*.log
+download_queue.csv
+uzupelnij_kody.log
+
+# Historyczne
+brakujace_kody_lista.txt
+brakujace_kody_przyklady.txt
+
+# Claude Code (lokalne ustawienia)
+.claude/
+offline_mirror/.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# OS
+Thumbs.db
+.DS_Store

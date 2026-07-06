@@ -1,0 +1,862 @@
+{
+  "generated": "2026-07-06 09:52",
+  "summary": {
+    "brands_checked": 26,
+    "brands_with_new": 4,
+    "total_new": 14
+  },
+  "new_products": [
+    {
+      "brand": "DEVELOP",
+      "filename": "Develop-TN331C-Toner-28-0K-Cyan.html",
+      "url": "https://www.tonerzentrale.de/shop/Artikel/Develop-TN331C-Toner-28-0K-Cyan.html",
+      "text": "Develop TN331C Toner 28.0K Cyan",
+      "section": "Neuestes Verbrauchsmaterial f�r Develop"
+    },
+    {
+      "brand": "DEVELOP",
+      "filename": "Develop-TN331K-Toner-28-0K-Schwarz.html",
+      "url": "https://www.tonerzentrale.de/shop/Artikel/Develop-TN331K-Toner-28-0K-Schwarz.html",
+      "text": "Develop TN331K Toner 28.0K Schwarz",
+      "section": "Neuestes Verbrauchsmaterial f�r Develop"
+    },
+    {
+      "brand": "DEVELOP",
+      "filename": "Develop-TN331M-Toner-28-0K-Magenta.html",
+      "url": "https://www.tonerzentrale.de/shop/Artikel/Develop-TN331M-Toner-28-0K-Magenta.html",
+      "text": "Develop TN331M Toner 28.0K Magenta",
+      "section": "Neuestes Verbrauchsmaterial f�r Develop"
+    },
+    {
+      "brand": "DEVELOP",
+      "filename": "Develop-TN331Y-Toner-28-0K-Gelb.html",
+      "url": "https://www.tonerzentrale.de/shop/Artikel/Develop-TN331Y-Toner-28-0K-Gelb.html",
+      "text": "Develop TN331Y Toner 28.0K Gelb",
+      "section": "Neuestes Verbrauchsmaterial f�r Develop"
+    },
+    {
+      "brand": "EPSON",
+      "filename": "Epson-SJIC57PY-Tinte-C13T58J440-40ml-Gelb.html",
+      "url": "https://www.tonerzentrale.de/shop/Artikel/Epson-SJIC57PY-Tinte-C13T58J440-40ml-Gelb.html",
+      "text": "Epson SJIC57PY Tinte C13T58J440 40ml Gelb",
+      "section": "Neue Drucker von Epson"
+    },
+    {
+      "brand": "EPSON",
+      "filename": "Epson-SJIC57PC-Tinte-C13T58J240-40ml-Cyan.html",
+      "url": "https://www.tonerzentrale.de/shop/Artikel/Epson-SJIC57PC-Tinte-C13T58J240-40ml-Cyan.html",
+      "text": "Epson SJIC57PC Tinte C13T58J240 40ml Cyan",
+      "section": "Neue Drucker von Epson"
+    },
+    {
+      "brand": "EPSON",
+      "filename": "Epson-SJIC57PBK-Tinte-C13T58J140-40ml-Schwarz.html",
+      "url": "https://www.tonerzentrale.de/shop/Artikel/Epson-SJIC57PBK-Tinte-C13T58J140-40ml-Schwarz.html",
+      "text": "Epson SJIC57PBK Tinte C13T58J140 40ml Schwarz",
+      "section": "Neue Drucker von Epson"
+    },
+    {
+      "brand": "EPSON",
+      "filename": "Epson-SJIC57PM-Tinte-C13T58J340-40ml-Magenta.html",
+      "url": "https://www.tonerzentrale.de/shop/Artikel/Epson-SJIC57PM-Tinte-C13T58J340-40ml-Magenta.html",
+      "text": "Epson SJIC57PM Tinte C13T58J340 40ml Magenta",
+      "section": "Neue Drucker von Epson"
+    },
+    {
+      "brand": "HP",
+      "filename": "HP-162A-Toner-W1620A-3-0K-Schwarz.html",
+      "url": "https://www.tonerzentrale.de/shop/Artikel/HP-162A-Toner-W1620A-3-0K-Schwarz.html",
+      "text": "HP 162A Toner W1620A 3.0K Schwarz",
+      "section": "Neue Drucker von HP"
+    },
+    {
+      "brand": "HP",
+      "filename": "HP-162X-Toner-W1620X-10-0K-Schwarz.html",
+      "url": "https://www.tonerzentrale.de/shop/Artikel/HP-162X-Toner-W1620X-10-0K-Schwarz.html",
+      "text": "HP 162X Toner W1620X 10.0K Schwarz",
+      "section": "Neue Drucker von HP"
+    },
+    {
+      "brand": "XEROX",
+      "filename": "Xerox-006R05055-Toner-1-3K-Schwarz.html",
+      "url": "https://www.tonerzentrale.de/shop/Artikel/Xerox-006R05055-Toner-1-3K-Schwarz.html",
+      "text": "Xerox 006R05055 Toner 1.3K Schwarz",
+      "section": "Neue Drucker von Xerox"
+    },
+    {
+      "brand": "XEROX",
+      "filename": "Xerox-006R05056-Toner-1-2K-Cyan.html",
+      "url": "https://www.tonerzentrale.de/shop/Artikel/Xerox-006R05056-Toner-1-2K-Cyan.html",
+      "text": "Xerox 006R05056 Toner 1.2K Cyan",
+      "section": "Neue Drucker von Xerox"
+    },
+    {
+      "brand": "XEROX",
+      "filename": "Xerox-006R05057-Toner-1-2K-Magenta.html",
+      "url": "https://www.tonerzentrale.de/shop/Artikel/Xerox-006R05057-Toner-1-2K-Magenta.html",
+      "text": "Xerox 006R05057 Toner 1.2K Magenta",
+      "section": "Neue Drucker von Xerox"
+    },
+    {
+      "brand": "XEROX",
+      "filename": "Xerox-006R05058-Toner-1-2K-Gelb.html",
+      "url": "https://www.tonerzentrale.de/shop/Artikel/Xerox-006R05058-Toner-1-2K-Gelb.html",
+      "text": "Xerox 006R05058 Toner 1.2K Gelb",
+      "section": "Neue Drucker von Xerox"
+    }
+  ],
+  "brands": [
+    {
+      "brand": "BROTHER",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "Brother-D02ASA001-Fixiereinheit.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Brother-D02ASA001-Fixiereinheit.html",
+          "text": "Brother  D02ASA001 Fixiereinheit",
+          "section": "Neue Drucker von Brother"
+        },
+        {
+          "filename": "Brother-BU635CL-Transfereinheit-50-0K.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Brother-BU635CL-Transfereinheit-50-0K.html",
+          "text": "Brother BU635CL Transfereinheit 50.0K",
+          "section": "Neue Drucker von Brother"
+        },
+        {
+          "filename": "Brother-DR625CL-Trommeleinheit-Color-30-0K.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Brother-DR625CL-Trommeleinheit-Color-30-0K.html",
+          "text": "Brother DR625CL Trommeleinheit Color 30.0K",
+          "section": "Neue Drucker von Brother"
+        },
+        {
+          "filename": "Brother-FD5000-Fixiereinheit-100-0K.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Brother-FD5000-Fixiereinheit-100-0K.html",
+          "text": "Brother FD5000 Fixiereinheit 100.0K",
+          "section": "Neue Drucker von Brother"
+        }
+      ],
+      "new": []
+    },
+    {
+      "brand": "CANON",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "Canon-T14BK-Toner-44-5K-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Canon-T14BK-Toner-44-5K-Schwarz.html",
+          "text": "Canon T14BK Toner 44.5K Schwarz",
+          "section": "Neue Drucker von Canon"
+        },
+        {
+          "filename": "Canon-T14C-Toner-44-0K-Cyan.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Canon-T14C-Toner-44-0K-Cyan.html",
+          "text": "Canon T14C Toner 44.0K Cyan",
+          "section": "Neue Drucker von Canon"
+        },
+        {
+          "filename": "Canon-T14Y-Toner-44-0K-Gelb.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Canon-T14Y-Toner-44-0K-Gelb.html",
+          "text": "Canon T14Y Toner 44.0K Gelb",
+          "section": "Neue Drucker von Canon"
+        },
+        {
+          "filename": "Canon-T14M-Toner-44-0K-Magenta.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Canon-T14M-Toner-44-0K-Magenta.html",
+          "text": "Canon T14M Toner 44.0K Magenta",
+          "section": "Neue Drucker von Canon"
+        }
+      ],
+      "new": []
+    },
+    {
+      "brand": "COMPUPRINT",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "Compuprint-SP40-PKR5287-Farbband-6-Stk-je-4.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Compuprint-SP40-PKR5287-Farbband-6-Stk-je-4.html",
+          "text": "Compuprint SP40 PKR5287 Farbband 6 Stk - je 4 MIO Zeichen",
+          "section": "Neuestes Verbrauchsmaterial f�r undefined"
+        },
+        {
+          "filename": "Compuprint-SP40-Plus-PRK6287-Farbband-6-Stk.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Compuprint-SP40-Plus-PRK6287-Farbband-6-Stk.html",
+          "text": "Compuprint SP40 Plus PRK6287 Farbband 6 Stk - je 10 MIO Zeichen",
+          "section": "Neuestes Verbrauchsmaterial f�r undefined"
+        }
+      ],
+      "new": []
+    },
+    {
+      "brand": "DELL",
+      "status": "ok",
+      "links": [],
+      "new": []
+    },
+    {
+      "brand": "DEVELOP",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "Develop-TN331C-Toner-28-0K-Cyan.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Develop-TN331C-Toner-28-0K-Cyan.html",
+          "text": "Develop TN331C Toner 28.0K Cyan",
+          "section": "Neuestes Verbrauchsmaterial f�r Develop"
+        },
+        {
+          "filename": "Develop-TN331K-Toner-28-0K-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Develop-TN331K-Toner-28-0K-Schwarz.html",
+          "text": "Develop TN331K Toner 28.0K Schwarz",
+          "section": "Neuestes Verbrauchsmaterial f�r Develop"
+        },
+        {
+          "filename": "Develop-TN331M-Toner-28-0K-Magenta.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Develop-TN331M-Toner-28-0K-Magenta.html",
+          "text": "Develop TN331M Toner 28.0K Magenta",
+          "section": "Neuestes Verbrauchsmaterial f�r Develop"
+        },
+        {
+          "filename": "Develop-TN331Y-Toner-28-0K-Gelb.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Develop-TN331Y-Toner-28-0K-Gelb.html",
+          "text": "Develop TN331Y Toner 28.0K Gelb",
+          "section": "Neuestes Verbrauchsmaterial f�r Develop"
+        }
+      ],
+      "new": [
+        {
+          "filename": "Develop-TN331C-Toner-28-0K-Cyan.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Develop-TN331C-Toner-28-0K-Cyan.html",
+          "text": "Develop TN331C Toner 28.0K Cyan",
+          "section": "Neuestes Verbrauchsmaterial f�r Develop"
+        },
+        {
+          "filename": "Develop-TN331K-Toner-28-0K-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Develop-TN331K-Toner-28-0K-Schwarz.html",
+          "text": "Develop TN331K Toner 28.0K Schwarz",
+          "section": "Neuestes Verbrauchsmaterial f�r Develop"
+        },
+        {
+          "filename": "Develop-TN331M-Toner-28-0K-Magenta.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Develop-TN331M-Toner-28-0K-Magenta.html",
+          "text": "Develop TN331M Toner 28.0K Magenta",
+          "section": "Neuestes Verbrauchsmaterial f�r Develop"
+        },
+        {
+          "filename": "Develop-TN331Y-Toner-28-0K-Gelb.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Develop-TN331Y-Toner-28-0K-Gelb.html",
+          "text": "Develop TN331Y Toner 28.0K Gelb",
+          "section": "Neuestes Verbrauchsmaterial f�r Develop"
+        }
+      ]
+    },
+    {
+      "brand": "EPSON",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "Epson-SJIC57PY-Tinte-C13T58J440-40ml-Gelb.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Epson-SJIC57PY-Tinte-C13T58J440-40ml-Gelb.html",
+          "text": "Epson SJIC57PY Tinte C13T58J440 40ml Gelb",
+          "section": "Neue Drucker von Epson"
+        },
+        {
+          "filename": "Epson-SJIC57PC-Tinte-C13T58J240-40ml-Cyan.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Epson-SJIC57PC-Tinte-C13T58J240-40ml-Cyan.html",
+          "text": "Epson SJIC57PC Tinte C13T58J240 40ml Cyan",
+          "section": "Neue Drucker von Epson"
+        },
+        {
+          "filename": "Epson-SJIC57PBK-Tinte-C13T58J140-40ml-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Epson-SJIC57PBK-Tinte-C13T58J140-40ml-Schwarz.html",
+          "text": "Epson SJIC57PBK Tinte C13T58J140 40ml Schwarz",
+          "section": "Neue Drucker von Epson"
+        },
+        {
+          "filename": "Epson-SJIC57PM-Tinte-C13T58J340-40ml-Magenta.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Epson-SJIC57PM-Tinte-C13T58J340-40ml-Magenta.html",
+          "text": "Epson SJIC57PM Tinte C13T58J340 40ml Magenta",
+          "section": "Neue Drucker von Epson"
+        }
+      ],
+      "new": [
+        {
+          "filename": "Epson-SJIC57PY-Tinte-C13T58J440-40ml-Gelb.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Epson-SJIC57PY-Tinte-C13T58J440-40ml-Gelb.html",
+          "text": "Epson SJIC57PY Tinte C13T58J440 40ml Gelb",
+          "section": "Neue Drucker von Epson"
+        },
+        {
+          "filename": "Epson-SJIC57PC-Tinte-C13T58J240-40ml-Cyan.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Epson-SJIC57PC-Tinte-C13T58J240-40ml-Cyan.html",
+          "text": "Epson SJIC57PC Tinte C13T58J240 40ml Cyan",
+          "section": "Neue Drucker von Epson"
+        },
+        {
+          "filename": "Epson-SJIC57PBK-Tinte-C13T58J140-40ml-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Epson-SJIC57PBK-Tinte-C13T58J140-40ml-Schwarz.html",
+          "text": "Epson SJIC57PBK Tinte C13T58J140 40ml Schwarz",
+          "section": "Neue Drucker von Epson"
+        },
+        {
+          "filename": "Epson-SJIC57PM-Tinte-C13T58J340-40ml-Magenta.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Epson-SJIC57PM-Tinte-C13T58J340-40ml-Magenta.html",
+          "text": "Epson SJIC57PM Tinte C13T58J340 40ml Magenta",
+          "section": "Neue Drucker von Epson"
+        }
+      ]
+    },
+    {
+      "brand": "HP",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "HP-162A-Toner-W1620A-3-0K-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/HP-162A-Toner-W1620A-3-0K-Schwarz.html",
+          "text": "HP 162A Toner W1620A 3.0K Schwarz",
+          "section": "Neue Drucker von HP"
+        },
+        {
+          "filename": "HP-162X-Toner-W1620X-10-0K-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/HP-162X-Toner-W1620X-10-0K-Schwarz.html",
+          "text": "HP 162X Toner W1620X 10.0K Schwarz",
+          "section": "Neue Drucker von HP"
+        },
+        {
+          "filename": "HP-LaserJet-Fixiereinheit-RM2-2555-000CN.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/HP-LaserJet-Fixiereinheit-RM2-2555-000CN.html",
+          "text": "HP LaserJet Fixiereinheit RM2-2555-000CN",
+          "section": "Neue Drucker von HP"
+        },
+        {
+          "filename": "HP-160A-Toner-10-5K-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/HP-160A-Toner-10-5K-Schwarz.html",
+          "text": "HP 160A Toner 10.5K Schwarz",
+          "section": "Neue Drucker von HP"
+        }
+      ],
+      "new": [
+        {
+          "filename": "HP-162A-Toner-W1620A-3-0K-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/HP-162A-Toner-W1620A-3-0K-Schwarz.html",
+          "text": "HP 162A Toner W1620A 3.0K Schwarz",
+          "section": "Neue Drucker von HP"
+        },
+        {
+          "filename": "HP-162X-Toner-W1620X-10-0K-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/HP-162X-Toner-W1620X-10-0K-Schwarz.html",
+          "text": "HP 162X Toner W1620X 10.0K Schwarz",
+          "section": "Neue Drucker von HP"
+        }
+      ]
+    },
+    {
+      "brand": "KONICA-MINOLTA",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "Konica-DR913-Bildeinheit-ADWP0RD-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Konica-DR913-Bildeinheit-ADWP0RD-Schwarz.html",
+          "text": "Konica DR913 Bildeinheit ADWP0RD Schwarz",
+          "section": "Neuestes Verbrauchsmaterial f�r Konica-Minolta"
+        },
+        {
+          "filename": "Konica-Bizhub-TNP94C-Toner-9-0K-Cyan.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Konica-Bizhub-TNP94C-Toner-9-0K-Cyan.html",
+          "text": "Konica Bizhub TNP94C Toner 9.0K Cyan",
+          "section": "Neuestes Verbrauchsmaterial f�r Konica-Minolta"
+        },
+        {
+          "filename": "Konica-Bizhub-TNP94Y-Toner-9-0K-Gelb.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Konica-Bizhub-TNP94Y-Toner-9-0K-Gelb.html",
+          "text": "Konica Bizhub TNP94Y Toner 9.0K Gelb",
+          "section": "Neuestes Verbrauchsmaterial f�r Konica-Minolta"
+        },
+        {
+          "filename": "Konica-Bizhub-TNP94K-Toner-13-0K-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Konica-Bizhub-TNP94K-Toner-13-0K-Schwarz.html",
+          "text": "Konica Bizhub TNP94K Toner 13.0K Schwarz",
+          "section": "Neuestes Verbrauchsmaterial f�r Konica-Minolta"
+        }
+      ],
+      "new": []
+    },
+    {
+      "brand": "KYOCERA",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "Kyocera-DK5450-Bildtrommel-Color.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Kyocera-DK5450-Bildtrommel-Color.html",
+          "text": "Kyocera DK5450 Bildtrommel Color",
+          "section": "Neue Drucker von Kyocera"
+        },
+        {
+          "filename": "Kyocera-DK5451-Bildtrommel-Color.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Kyocera-DK5451-Bildtrommel-Color.html",
+          "text": "Kyocera DK5451 Bildtrommel Color",
+          "section": "Neue Drucker von Kyocera"
+        },
+        {
+          "filename": "Kyocera-DK7310-Bildtrommel-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Kyocera-DK7310-Bildtrommel-Schwarz.html",
+          "text": "Kyocera DK7310 Bildtrommel Schwarz",
+          "section": "Neue Drucker von Kyocera"
+        },
+        {
+          "filename": "Kyocera-MK5370-Wartungskit-200-0K.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Kyocera-MK5370-Wartungskit-200-0K.html",
+          "text": "Kyocera MK5370 Wartungskit 200.0K",
+          "section": "Neue Drucker von Kyocera"
+        }
+      ],
+      "new": []
+    },
+    {
+      "brand": "LEXMARK",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "Lexmark-24B7542-Toner-31-0K-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Lexmark-24B7542-Toner-31-0K-Schwarz.html",
+          "text": "Lexmark 24B7542 Toner 31.0K Schwarz",
+          "section": "Neue Drucker von Lexmark"
+        },
+        {
+          "filename": "Lexmark-24B7619-Toner-31-0K.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Lexmark-24B7619-Toner-31-0K.html",
+          "text": "Lexmark 24B7619 Toner 31.0K",
+          "section": "Neue Drucker von Lexmark"
+        },
+        {
+          "filename": "Lexmark-20L7500-Heftklammern-2-0K-4x.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Lexmark-20L7500-Heftklammern-2-0K-4x.html",
+          "text": "Lexmark 20L7500 Heftklammern 2.0K 4x",
+          "section": "Neue Drucker von Lexmark"
+        },
+        {
+          "filename": "Lexmark-24B7620-Toner-11-7K-Cyan.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Lexmark-24B7620-Toner-11-7K-Cyan.html",
+          "text": "Lexmark 24B7620 Toner 11.7K Cyan",
+          "section": "Neue Drucker von Lexmark"
+        }
+      ],
+      "new": []
+    },
+    {
+      "brand": "OCE",
+      "status": "ok",
+      "links": [],
+      "new": []
+    },
+    {
+      "brand": "OKI",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "OKI-9006256-Toner-10-5K-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/OKI-9006256-Toner-10-5K-Schwarz.html",
+          "text": "OKI 9006256 Toner 10.5K Schwarz",
+          "section": "Neue Drucker von OKI"
+        },
+        {
+          "filename": "OKI-9006257-Toner-7-5K-Cyan.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/OKI-9006257-Toner-7-5K-Cyan.html",
+          "text": "OKI 9006257 Toner 7.5K Cyan",
+          "section": "Neue Drucker von OKI"
+        },
+        {
+          "filename": "OKI-9006258-Toner-7-5K-Magenta.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/OKI-9006258-Toner-7-5K-Magenta.html",
+          "text": "OKI 9006258 Toner 7.5K Magenta",
+          "section": "Neue Drucker von OKI"
+        },
+        {
+          "filename": "OKI-9006259-Toner-7-5K-Gelb.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/OKI-9006259-Toner-7-5K-Gelb.html",
+          "text": "OKI 9006259 Toner 7.5K Gelb",
+          "section": "Neue Drucker von OKI"
+        }
+      ],
+      "new": []
+    },
+    {
+      "brand": "OLIVETTI",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "Olivetti-B1452-Toner-7-0K-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Olivetti-B1452-Toner-7-0K-Schwarz.html",
+          "text": "Olivetti B1452 Toner 7.0K Schwarz",
+          "section": "Neuestes Verbrauchsmaterial f�r Olivetti"
+        },
+        {
+          "filename": "Olivetti-B1453-Toner-5-0K-Cyan.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Olivetti-B1453-Toner-5-0K-Cyan.html",
+          "text": "Olivetti B1453 Toner 5.0K Cyan",
+          "section": "Neuestes Verbrauchsmaterial f�r Olivetti"
+        },
+        {
+          "filename": "Olivetti-B1454-Toner-5-0K-Magenta.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Olivetti-B1454-Toner-5-0K-Magenta.html",
+          "text": "Olivetti B1454 Toner 5.0K Magenta",
+          "section": "Neuestes Verbrauchsmaterial f�r Olivetti"
+        },
+        {
+          "filename": "Olivetti-B1455-Toner-5-0K-Gelb.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Olivetti-B1455-Toner-5-0K-Gelb.html",
+          "text": "Olivetti B1455 Toner 5.0K Gelb",
+          "section": "Neuestes Verbrauchsmaterial f�r Olivetti"
+        }
+      ],
+      "new": []
+    },
+    {
+      "brand": "PANASONIC",
+      "status": "ok",
+      "links": [],
+      "new": []
+    },
+    {
+      "brand": "PRIMERA",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "Primera-LX3000-Druckkopf-53001-Color.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Primera-LX3000-Druckkopf-53001-Color.html",
+          "text": "Primera LX3000 Druckkopf 53001 Color",
+          "section": "Neuestes Verbrauchsmaterial f�r Primera"
+        },
+        {
+          "filename": "Primera-53002-Tinte-60ml-Magenta.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Primera-53002-Tinte-60ml-Magenta.html",
+          "text": "Primera 53002 Tinte 60ml Magenta",
+          "section": "Neuestes Verbrauchsmaterial f�r Primera"
+        },
+        {
+          "filename": "Primera-53003-Tinte-60ml-Gelb.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Primera-53003-Tinte-60ml-Gelb.html",
+          "text": "Primera 53003 Tinte 60ml Gelb",
+          "section": "Neuestes Verbrauchsmaterial f�r Primera"
+        },
+        {
+          "filename": "Primera-53004-Tinte-60ml-Cyan.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Primera-53004-Tinte-60ml-Cyan.html",
+          "text": "Primera 53004 Tinte 60ml Cyan",
+          "section": "Neuestes Verbrauchsmaterial f�r Primera"
+        }
+      ],
+      "new": []
+    },
+    {
+      "brand": "PRINTRONIX",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "Printronix-P7000-P8000-Farbband-255048401.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Printronix-P7000-P8000-Farbband-255048401.html",
+          "text": "Printronix  P7000 P8000 - Farbband 255048401 Extended Life - 4 x 30.000 Seiten",
+          "section": "Neuestes Verbrauchsmaterial f�r Printronix"
+        },
+        {
+          "filename": "Printronix-Farbband-255049101-Standard-Life.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Printronix-Farbband-255049101-Standard-Life.html",
+          "text": "Printronix Farbband 255049101 - Standard Life  17.000 Seiten VE=4",
+          "section": "Neuestes Verbrauchsmaterial f�r Printronix"
+        }
+      ],
+      "new": []
+    },
+    {
+      "brand": "RICOH",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "Ricoh-Toner-828485-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Ricoh-Toner-828485-Schwarz.html",
+          "text": "Ricoh Toner 828485 Schwarz",
+          "section": "Neue Drucker von Ricoh"
+        },
+        {
+          "filename": "Ricoh-842773-Toner-17-5K-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Ricoh-842773-Toner-17-5K-Schwarz.html",
+          "text": "Ricoh 842773 Toner 17.5K Schwarz",
+          "section": "Neue Drucker von Ricoh"
+        },
+        {
+          "filename": "Ricoh-842827-Toner-34-6K-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Ricoh-842827-Toner-34-6K-Schwarz.html",
+          "text": "Ricoh 842827 Toner 34.6K Schwarz",
+          "section": "Neue Drucker von Ricoh"
+        },
+        {
+          "filename": "Ricoh-842828-Toner-50-3K-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Ricoh-842828-Toner-50-3K-Schwarz.html",
+          "text": "Ricoh 842828 Toner 50.3K Schwarz",
+          "section": "Neue Drucker von Ricoh"
+        }
+      ],
+      "new": []
+    },
+    {
+      "brand": "RISOGRAPH",
+      "status": "ok",
+      "links": [],
+      "new": []
+    },
+    {
+      "brand": "SAMSUNG",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "Samsung-Fixiereinheit-JC91-01194A.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Samsung-Fixiereinheit-JC91-01194A.html",
+          "text": "Samsung Fixiereinheit JC91-01194A",
+          "section": "Neuestes Verbrauchsmaterial f�r Samsung"
+        },
+        {
+          "filename": "Samsung-Fixiereinheit-JC9101157A.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Samsung-Fixiereinheit-JC9101157A.html",
+          "text": "Samsung Fixiereinheit JC9101157A",
+          "section": "Neuestes Verbrauchsmaterial f�r Samsung"
+        },
+        {
+          "filename": "Samsung-JC93-01117B-ue-Band-Transferband-PTB.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Samsung-JC93-01117B-ue-Band-Transferband-PTB.html",
+          "text": "Samsung JC93-01117B Ü-Band Transferband PTB",
+          "section": "Neuestes Verbrauchsmaterial f�r Samsung"
+        },
+        {
+          "filename": "Samsung-Fixiereinheit-JC9101242A.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Samsung-Fixiereinheit-JC9101242A.html",
+          "text": "Samsung Fixiereinheit JC9101242A",
+          "section": "Neuestes Verbrauchsmaterial f�r Samsung"
+        }
+      ],
+      "new": []
+    },
+    {
+      "brand": "SHARP",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "Sharp-MXB42DU-Trommeleinheit-40-0K.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Sharp-MXB42DU-Trommeleinheit-40-0K.html",
+          "text": "Sharp MXB42DU Trommeleinheit 40.0K",
+          "section": "Neuestes Verbrauchsmaterial f�r Sharp"
+        },
+        {
+          "filename": "Sharp-MXB46KA-Fixiereinheit.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Sharp-MXB46KA-Fixiereinheit.html",
+          "text": "Sharp MXB46KA Fixiereinheit",
+          "section": "Neuestes Verbrauchsmaterial f�r Sharp"
+        },
+        {
+          "filename": "Sharp-BP-HB100-Resttonerbehaelter.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Sharp-BP-HB100-Resttonerbehaelter.html",
+          "text": "Sharp BP-HB100 Resttonerbehälter",
+          "section": "Neuestes Verbrauchsmaterial f�r Sharp"
+        },
+        {
+          "filename": "Sharp-MXC-51-HB-Resttonerbehaelter.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Sharp-MXC-51-HB-Resttonerbehaelter.html",
+          "text": "Sharp MXC-51 HB Resttonerbehälter",
+          "section": "Neuestes Verbrauchsmaterial f�r Sharp"
+        }
+      ],
+      "new": []
+    },
+    {
+      "brand": "SIEMENS-NIXDORF",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "Siemens-Nixdorf-ND69-Beetle-60-Farbband.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Siemens-Nixdorf-ND69-Beetle-60-Farbband.html",
+          "text": "Siemens-Nixdorf ND69 Beetle-60 - Farbband 10600003247 Nylon schwarz",
+          "section": "Neuestes Verbrauchsmaterial f�r SIEMENS-NIXDORF"
+        }
+      ],
+      "new": []
+    },
+    {
+      "brand": "TALLY-GENICOM",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "Tally-099007-Nylonband-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Tally-099007-Nylonband-Schwarz.html",
+          "text": "Tally 099007 Nylonband Schwarz",
+          "section": "Neuestes Verbrauchsmaterial f�r Tally-Genicom"
+        },
+        {
+          "filename": "Tally-MIP480KA-Farbband.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Tally-MIP480KA-Farbband.html",
+          "text": "Tally MIP480KA Farbband",
+          "section": "Neuestes Verbrauchsmaterial f�r Tally-Genicom"
+        },
+        {
+          "filename": "Tally-Genicom-Farbband-99003L-10-000-000.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Tally-Genicom-Farbband-99003L-10-000-000.html",
+          "text": "Tally Genicom Farbband 99003L 10.000.000 Zeichen",
+          "section": "Neuestes Verbrauchsmaterial f�r Tally-Genicom"
+        },
+        {
+          "filename": "Tally-Genicom-Farbband-99004L-15-000-000.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Tally-Genicom-Farbband-99004L-15-000-000.html",
+          "text": "Tally Genicom Farbband 99004L 15.000.000 Zeichen",
+          "section": "Neuestes Verbrauchsmaterial f�r Tally-Genicom"
+        }
+      ],
+      "new": []
+    },
+    {
+      "brand": "TOSHIBA",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "Toshiba-PU5008A-Bildeinheit-6LK67102100.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Toshiba-PU5008A-Bildeinheit-6LK67102100.html",
+          "text": "Toshiba PU5008A Bildeinheit 6LK67102100",
+          "section": "Neuestes Verbrauchsmaterial f�r Toshiba"
+        },
+        {
+          "filename": "Toshiba-PU5018A-Bildeinheit-6LK67102300.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Toshiba-PU5018A-Bildeinheit-6LK67102300.html",
+          "text": "Toshiba PU5018A Bildeinheit 6LK67102300",
+          "section": "Neuestes Verbrauchsmaterial f�r Toshiba"
+        },
+        {
+          "filename": "Toshiba-T449SER-Tonerkartusche-31-0K.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Toshiba-T449SER-Tonerkartusche-31-0K.html",
+          "text": "Toshiba T449SER Tonerkartusche 31.0K",
+          "section": "Neuestes Verbrauchsmaterial f�r Toshiba"
+        },
+        {
+          "filename": "Toshiba-TFC509EC-Toner-15-0K-Cyan.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Toshiba-TFC509EC-Toner-15-0K-Cyan.html",
+          "text": "Toshiba TFC509EC Toner 15.0K Cyan",
+          "section": "Neuestes Verbrauchsmaterial f�r Toshiba"
+        }
+      ],
+      "new": []
+    },
+    {
+      "brand": "TRIUMPH-ADLER",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "TA-Utax-PK-1013-Toner-10-0K.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/TA-Utax-PK-1013-Toner-10-0K.html",
+          "text": "TA Utax PK-1013 Toner 10.0K",
+          "section": "Neuestes Verbrauchsmaterial f�r Triumph-Adler"
+        },
+        {
+          "filename": "TA-Utax-PK-1014-Toner-10-0K.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/TA-Utax-PK-1014-Toner-10-0K.html",
+          "text": "TA Utax PK-1014 Toner 10.0K",
+          "section": "Neuestes Verbrauchsmaterial f�r Triumph-Adler"
+        },
+        {
+          "filename": "TA-Utax-PK-5025C-Toner-Kit-3-2K-Cyan.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/TA-Utax-PK-5025C-Toner-Kit-3-2K-Cyan.html",
+          "text": "TA Utax PK-5025C Toner-Kit 3.2K Cyan",
+          "section": "Neuestes Verbrauchsmaterial f�r Triumph-Adler"
+        },
+        {
+          "filename": "TA-Utax-PK-5025Y-Toner-Kit-3-2K-Gelb.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/TA-Utax-PK-5025Y-Toner-Kit-3-2K-Gelb.html",
+          "text": "TA Utax PK-5025Y Toner-Kit 3.2K Gelb",
+          "section": "Neuestes Verbrauchsmaterial f�r Triumph-Adler"
+        }
+      ],
+      "new": []
+    },
+    {
+      "brand": "UTAX",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "Utax-PK5026K-Toner-1-25K-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Utax-PK5026K-Toner-1-25K-Schwarz.html",
+          "text": "Utax PK5026K Toner 1.25K Schwarz",
+          "section": "Neuestes Verbrauchsmaterial f�r Utax"
+        },
+        {
+          "filename": "Utax-PK5026C-Toner-1-25K-Cyan.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Utax-PK5026C-Toner-1-25K-Cyan.html",
+          "text": "Utax PK5026C Toner 1.25K Cyan",
+          "section": "Neuestes Verbrauchsmaterial f�r Utax"
+        },
+        {
+          "filename": "Utax-PK5026Y-Toner-1-25K-Gelb.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Utax-PK5026Y-Toner-1-25K-Gelb.html",
+          "text": "Utax PK5026Y Toner 1.25K Gelb",
+          "section": "Neuestes Verbrauchsmaterial f�r Utax"
+        },
+        {
+          "filename": "Utax-PK5026M-Toner-1-25K-Magenta.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Utax-PK5026M-Toner-1-25K-Magenta.html",
+          "text": "Utax PK5026M Toner 1.25K Magenta",
+          "section": "Neuestes Verbrauchsmaterial f�r Utax"
+        }
+      ],
+      "new": []
+    },
+    {
+      "brand": "XEROX",
+      "status": "ok",
+      "links": [
+        {
+          "filename": "Xerox-006R05055-Toner-1-3K-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Xerox-006R05055-Toner-1-3K-Schwarz.html",
+          "text": "Xerox 006R05055 Toner 1.3K Schwarz",
+          "section": "Neue Drucker von Xerox"
+        },
+        {
+          "filename": "Xerox-006R05056-Toner-1-2K-Cyan.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Xerox-006R05056-Toner-1-2K-Cyan.html",
+          "text": "Xerox 006R05056 Toner 1.2K Cyan",
+          "section": "Neue Drucker von Xerox"
+        },
+        {
+          "filename": "Xerox-006R05057-Toner-1-2K-Magenta.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Xerox-006R05057-Toner-1-2K-Magenta.html",
+          "text": "Xerox 006R05057 Toner 1.2K Magenta",
+          "section": "Neue Drucker von Xerox"
+        },
+        {
+          "filename": "Xerox-006R05058-Toner-1-2K-Gelb.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Xerox-006R05058-Toner-1-2K-Gelb.html",
+          "text": "Xerox 006R05058 Toner 1.2K Gelb",
+          "section": "Neue Drucker von Xerox"
+        }
+      ],
+      "new": [
+        {
+          "filename": "Xerox-006R05055-Toner-1-3K-Schwarz.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Xerox-006R05055-Toner-1-3K-Schwarz.html",
+          "text": "Xerox 006R05055 Toner 1.3K Schwarz",
+          "section": "Neue Drucker von Xerox"
+        },
+        {
+          "filename": "Xerox-006R05056-Toner-1-2K-Cyan.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Xerox-006R05056-Toner-1-2K-Cyan.html",
+          "text": "Xerox 006R05056 Toner 1.2K Cyan",
+          "section": "Neue Drucker von Xerox"
+        },
+        {
+          "filename": "Xerox-006R05057-Toner-1-2K-Magenta.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Xerox-006R05057-Toner-1-2K-Magenta.html",
+          "text": "Xerox 006R05057 Toner 1.2K Magenta",
+          "section": "Neue Drucker von Xerox"
+        },
+        {
+          "filename": "Xerox-006R05058-Toner-1-2K-Gelb.html",
+          "url": "https://www.tonerzentrale.de/shop/Artikel/Xerox-006R05058-Toner-1-2K-Gelb.html",
+          "text": "Xerox 006R05058 Toner 1.2K Gelb",
+          "section": "Neue Drucker von Xerox"
+        }
+      ]
+    }
+  ]
+}

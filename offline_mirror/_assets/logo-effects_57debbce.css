@@ -1,0 +1,76 @@
+/* Hersteller-Logos: Schatten + Lift-off Effekt (Finale Version: enger Abstand Text/Logo, kein Quetschen) */
+
+.contentblock .artcell_baender_img a,
+.verz_root_seite a,
+a.logo-fx,
+a[data-logo-fx] {
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+  vertical-align: top;
+}
+
+/* Logo-Bilder */
+.contentblock .artcell_baender_img a > img,
+.verz_root_seite a > img,
+a.logo-fx > img,
+a[data-logo-fx] > img {
+  display: inline-block;            /* statt block â†’ kein extra Zeilenabstand */
+  margin: 0;                        /* entfernt vertikale LÃ¼cken */
+  padding: 8px 10px;                /* etwas kompakter */
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,.18);
+  transition: transform .25s ease, box-shadow .25s ease, filter .25s ease;
+  will-change: transform;
+  height: auto;
+  width: auto;
+  max-width: 230px;
+  vertical-align: middle;
+}
+
+/* Hover/Fokus: sanftes Anheben */
+.contentblock .artcell_baender_img a:hover > img,
+.contentblock .artcell_baender_img a:focus > img,
+.verz_root_seite a:hover > img,
+.verz_root_seite a:focus > img,
+a.logo-fx:hover > img,
+a.logo-fx:focus > img,
+a[data-logo-fx]:hover > img,
+a[data-logo-fx]:focus > img {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,.22), 0 3px 6px rgba(0,0,0,.14);
+  filter: saturate(1.05);
+}
+
+/* Tastaturfokus */
+.contentblock .artcell_baender_img a:focus,
+.verz_root_seite a:focus,
+a.logo-fx:focus,
+a[data-logo-fx]:focus {
+  outline: 2px solid #04B4AE;
+  outline-offset: 4px;
+  border-radius: 12px;
+}
+
+/* Alt-Text (z. B. <span> oder Beschreibung unter dem Logo) */
+.contentblock .artcell_baender_img a span,
+.verz_root_seite a span,
+a.logo-fx span,
+a[data-logo-fx] span {
+  display: block;
+  margin-top: -2px;                 /* negiert den minimalen Inline-Gap */
+  font-size: 0.9em;
+  color: #333;
+  line-height: 1.1;
+}
+
+/* Bewegungsreduktion */
+@media (prefers-reduced-motion: reduce) {
+  .contentblock .artcell_baender_img a > img,
+  .verz_root_seite a > img,
+  a.logo-fx > img,
+  a[data-logo-fx] > img {
+    transition: none;
+  }
+}
